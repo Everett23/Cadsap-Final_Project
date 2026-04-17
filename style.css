@@ -1,0 +1,354 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:  'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-image: url('image/background1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.5;
+    padding-top: 70px;
+}
+#header{
+    width: 50%;
+    height: 100vh;
+    /**/
+    background-image: url(image/evo1.png);
+    background-size: cover;
+    background-position: center;
+}
+
+html::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
+
+body {
+    position: relative;
+    z-index: 1;
+}
+.container{
+    padding: 10px 5%;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    flex-wrap: wrap;
+}
+
+.logo{
+    width: 140px;
+    filter: brightness(1.1) contrast(1.1);
+    transition: all 0.3s ease;
+    image-rendering: -webkit-optimize-contrast;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+
+.logo:hover {
+    filter: brightness(1.2) contrast(1.2);
+    transform: scale(1.05);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px 0;
+}
+
+nav ul li a{
+    color: #eee7e7;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+nav ul li a::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #ff004f;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.header-text{
+    margin-top:20% ;
+    font-size: 30px;
+    text-align: center;
+}
+.header-text h1{
+    font-size: 60px;
+    margin-top: 20px;
+    display: inline-block;
+    padding: 1rem 1.5rem;
+    color: #fff;
+    background-color: #000;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.header-text h1 span{
+    color: #fff;
+}
+.header-text h2{
+    font-size: 40px;
+    margin-top: 15px;
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    color: #fff;
+    background-color: #000;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+/*----------about----------*/
+#about{
+    padding: 80px 0;
+    color: floralwhite;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.about-col-1{
+    flex-basis: 35%;
+}
+.about-col-1 img{
+    width: 100%;
+    border-radius: 15px;
+    max-width: 100%;
+    height: auto;
+}
+.about-col-2{
+    flex-basis: 60%;
+}
+.sub-title{
+    font-size: 60px;
+    font-weight: 600;
+    color: #8f0a0a;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.tab-titles{
+    display: flex;
+    margin: 20px 0 40px;
+    justify-content: space-between;
+}
+.tab-links{
+    margin-right: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+}
+
+.tab-links::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #8f0a0a;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+}
+
+.tab-links.active-link::after{
+    width: 50%;
+}
+
+.tab-contents {
+    display: none;
+    padding: 20px;
+    border: 1px solid #4b61e2;
+    border-radius: 5px;
+    background-color: #3331316e;
+    margin-top: 10px;
+}
+
+.tab-contents.active-tab {
+    display: block;
+}
+
+#projects,
+#skills,
+#contact {
+    padding: 80px 0;
+    position: relative;
+    border: 2px solid rgba(255, 0, 0, 0.55);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.35);
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.45);
+    margin: 40px auto;
+}
+
+#projects::before,
+#skills::before,
+#contact::before {
+    content: '';
+    position: absolute;
+    inset: -10px;
+    border-radius: 24px;
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.25), transparent 45%);
+    z-index: -1;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #020002;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+span {
+    font-weight: bold;
+    color: #eee8e8;
+}
+
+/*-------------services-----------*/
+#services {
+    padding: 30px 0;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.service-item {
+    background: #262626;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+
+.service-item:hover {
+    transform: translateY(-10px);
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    font-size: 32px;  /* Slightly larger icons */
+    margin-right: 25px;  /* More spacing between icons */
+    color: #fff;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);  /* Custom easing for smoother motion */
+    display: inline-block;
+    position: relative;  /* For pseudo-element effects */
+    padding: 8px;  /* Larger hit area */
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Enhanced hover effects for each platform */
+.social-icons a .fa-facebook:hover {
+    color: #8f0a0a;
+    transform: translateY(-5px) scale(1.15);
+    filter: drop-shadow(0 0 12px rgba(143, 10, 10, 0.7));
+}
+
+.social-icons a .fa-instagram:hover {
+    color: #8f0a0a;
+    transform: translateY(-5px) scale(1.15);
+    filter: drop-shadow(0 0 12px rgba(143, 10, 10, 0.7));
+}
+
+.social-icons a .fa-github:hover {
+    color: #8f0a0a;
+    transform: translateY(-5px) scale(1.15);
+    filter: drop-shadow(0 0 12px rgba(143, 10, 10, 0.7));
+}
+
+/* Improved pulse animation with smoother timing */
+@keyframes pulse {
+    0% { 
+        transform: scale(1);
+        filter: brightness(1);
+    }
+    50% { 
+        transform: scale(1.12);
+        filter: brightness(1.2);
+    }
+    100% { 
+        transform: scale(1);
+        filter: brightness(1);
+    }
+}
+
+/* Add floating effect */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Apply animations on hover */
+.social-icons a:hover {
+    animation: float 1.5s ease-in-out infinite;
+}
+
+/* Optional: Add subtle glow effect on initial state */
+.social-icons a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(255,255,255,0.1) 0%, transparent 70%);
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.social-icons a:hover::before {
+    opacity: 1;
+}
+
+/* Style for contact information */
+.contact-left p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.contact-left i {
+    color: #333;
+    margin-right: 15px;
+    font-size: 25px;
+}
